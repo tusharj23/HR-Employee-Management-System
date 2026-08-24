@@ -81,6 +81,3 @@ pd.read_sql_query("SELECT * FROM employees LIMIT 10", conn)
 
 Using the recursive CTE, the notebook reconstructs the entire company hierarchy from just the `employees` table and computes, for every manager, their total headcount — direct reports plus everyone under those reports — with a single query.
 
-## License
-
-Free to use for learning and interview prep.
